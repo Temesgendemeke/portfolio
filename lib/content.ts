@@ -168,7 +168,7 @@ export const site = {
   ],
   contact: {
     location: "Wolkite, Ethiopia",
-    website: "temesgen.pro.et",
+    website: "temesgendemeke.vercel.app",
     phone: "+251963980170",
     email: "tdemeke36@gmail.com",
   },
