@@ -4,7 +4,7 @@ export const site = {
   initials: "TD",
   role: "Software Engineer",
   bio: [
-    "I build web and mobile applications, backend services, and automation tools for clients and independent products.",
+    "I design and build production-ready web and mobile applications, robust backend services, and practical automation tools for clients and independent products.",
   ],
   photo: "/profile.jpg" as string,
   skills: {
@@ -29,7 +29,9 @@ export const site = {
       "FastAPI",
       "Django",
       "Flask",
+      "Node.js",
       "Express",
+      "Supabase",
       "PostgreSQL",
       "MySQL",
       "Redis",

@@ -1,6 +1,7 @@
 import {
   BriefcaseBusinessIcon,
   DownloadIcon,
+  EyeIcon,
   GlobeIcon,
   MailIcon,
   MapPinIcon,
@@ -150,7 +151,7 @@ export default function Home() {
             <Button asChild className="mt-2">
               <a href="/temesgen-cv.pdf" download>
                 <DownloadIcon />
-                Download resume
+                View resume
               </a>
             </Button>
           </Reveal>
@@ -233,21 +234,21 @@ export default function Home() {
           </Reveal>
         </section> */}
 
-        <section id="skills">
-          <Reveal>
-            <h2 className="mb-5 text-2xl font-semibold tracking-tight">
-              Skills
-            </h2>
-            <Skills />
-          </Reveal>
-        </section>
-
         <section id="projects">
           <Reveal>
             <h2 className="mb-5 text-2xl font-semibold tracking-tight">
               Projects
             </h2>
             <Projects />
+          </Reveal>
+        </section>
+
+        <section id="skills">
+          <Reveal>
+            <h2 className="mb-5 text-2xl font-semibold tracking-tight">
+              Skills
+            </h2>
+            <Skills />
           </Reveal>
         </section>
 

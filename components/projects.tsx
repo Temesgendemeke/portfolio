@@ -109,10 +109,10 @@ export function Projects() {
       </ul>
 
       <Sheet open={!!open} onOpenChange={(isOpen) => !isOpen && setOpen(null)}>
-        <SheetContent side="right" className="w-[90vw] overflow-y-auto sm:max-w-lg">
+        <SheetContent side="right" className="w-[90vw] overflow-y-auto p-6 sm:max-w-lg">
           {open && (
             <>
-              <SheetHeader className="pr-10">
+              <SheetHeader className="p-0 pr-10">
                 <SheetTitle>{open.title}</SheetTitle>
                 <SheetDescription>{open.blurb}</SheetDescription>
               </SheetHeader>
